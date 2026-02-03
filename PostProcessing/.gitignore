@@ -1,0 +1,28 @@
+# Ignore everything
+*
+
+# But not these files...
+!*.py
+!*.in
+!*.scad
+!*.stl
+!*.ipynb
+!*.cpp
+!*.hpp
+!.gitignore
+!README.md
+!*.sh
+!*.slurm
+!Makefile
+!*_template-run-folder_*/
+!runs.txt
+!*.m
+!*.dat
+!CHARLES/multiRuns/*.csv
+
+# ...even if they are in subdirectories
+!*/
+
+# still ignore:
+.ipynb_checkpoints/
+*-jvxc-*

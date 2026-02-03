@@ -12,7 +12,7 @@ source ~/.bash_profile
 echo $CTI_LICENSE
 module purge
 module load system
-module load libpng/1.6.44
+module load libpng/1.6.53
 module load openmpi/5.0.5
 
 ml list
